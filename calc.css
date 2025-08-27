@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins',sans-serif;
+    box-sizing: border-box;
+    background-color: blue;
+    align-items: center;
+}
+h1{
+    font-size: medium;
+    font-style: italic;
+    color: azure;
+    align-items: center;
+    display: flex;
+
+}
